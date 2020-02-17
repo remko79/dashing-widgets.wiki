@@ -1,4 +1,4 @@
-For GitLab, currently we can fetch project data to get:
+For GitLab, we fetch data from projects to get:
 * Build status for the last master pipeline
 * Unit test coverage
 * Latest deploy for specified environments
