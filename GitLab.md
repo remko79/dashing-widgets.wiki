@@ -22,7 +22,7 @@ Each project has a key which is used in widgets to reference which project data 
 Each project is configured as follows:
 * `name`: Name used for display in the widgets
 * `fullPath`: Full path to the project in GitLab. For example if your project exists at http://gitlab.com/remko79/test1234, the fullPath should be `remko79/test1234`.
-* `environments`: An optional array of environment IDs for that project. When visiting the project environments in the webbrowser, get the ID from the url.
+* `environments`: An optional array of environment IDs for that project. When visiting the project environments using a webbrowser, get the ID from the url.
 
 ## Widgets
 Related widgets are:
