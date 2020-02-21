@@ -24,6 +24,7 @@ Each query object has a key which is used in widgets to reference which data to 
 Each query object is configured as follows:
 * `priorities`: A list of priorities to search for, for example `['P1', 'P2']`.
 * `teams`: An optional list of TEAM names to search for.
+* `notTeams`: An optional list of TEAM names to exclude in the results.
 * `acked`: Optional boolean to search for the acknowledged flag within OpsGenie.
 
 ### On calls configuration
